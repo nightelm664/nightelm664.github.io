@@ -38,7 +38,7 @@ Then open `http://localhost:8080` (or the URL shown). Or open `index.html` direc
 6. `work/corsair-partner.html` — Corsair Scimitar partner reel (30.5K)
 7. `work/moncada-visit.html` — Moncada RWF visit (39.7K)
 8. `work/giantx-era.html` — GIANTX era highlights (CV metrics)
-9. `work/echo-best-posts.html` — Echo best posts, Dec 2025 to Dec 2026 (public X/YouTube/IG data read 16 Dec 2026; notes in `research/echo-best-posts-2026-12.md`)
+9. `work/echo-best-posts.html` — Echo best posts, Dec 2025 to Dec 2026 (public X/YouTube/IG data read 16 Dec 2026)
 
 ## Design
 
