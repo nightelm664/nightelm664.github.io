@@ -34,3 +34,22 @@
     yearEl.textContent = String(new Date().getFullYear());
   }
 })();
+
+// YouTube lite embeds: load the player only when a YouTube card's play button is clicked.
+(function () {
+  document.querySelectorAll(".video-card[data-yt]").forEach(function (card) {
+    card.addEventListener("click", function (e) {
+      var play = e.target.closest && e.target.closest(".video-play");
+      if (!play || card.querySelector("iframe")) return;
+      e.preventDefault();
+      var f = document.createElement("iframe");
+      f.className = "video-embed";
+      f.src = "https://www.youtube-nocookie.com/embed/" + card.getAttribute("data-yt") + "?autoplay=1&rel=0";
+      f.title = "YouTube video player";
+      f.allow = "autoplay; encrypted-media; picture-in-picture";
+      f.allowFullscreen = true;
+      card.appendChild(f);
+    });
+  });
+})();
+
